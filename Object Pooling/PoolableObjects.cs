@@ -1,0 +1,22 @@
+public enum PoolableObjects
+{
+    TownHall,
+    Mortar,
+    ArcherTower,
+    Barracks,
+    Fireball,
+    Reinforcements,
+    Wall,
+    Arrows,
+    MortarProj,
+   GoldMine,
+   Enemy,
+    EnemyTargetCurrency,
+    EnemyTargetDefenses,
+    EnemyRanged,
+    EnemySuicide,
+    EnemySlime,
+    EnemyFlying,
+    GoblinBarrel,
+    EnemyMiner
+}

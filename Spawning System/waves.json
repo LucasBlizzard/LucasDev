@@ -1,0 +1,36 @@
+{
+  "waves": [
+    {
+      "id": 1,
+      "lanes": [
+        {
+          "direction": "North",
+          "spawners": [0, 2], 
+          "groups": [
+            {
+              "enemy": "Slime",
+              "count": 10,
+              "interval": 0.8
+            },
+            {
+              "enemy": "Orc",
+              "count": 3,
+              "interval": 2.0
+            }
+          ]
+        },
+        {
+          "direction": "East",
+          "spawners": [1],
+          "groups": [
+            {
+              "enemy": "SlimeFast",
+              "count": 8,
+              "interval": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
